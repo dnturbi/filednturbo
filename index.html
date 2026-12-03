@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#ececf1">
   <meta name="description" content="Danh sách skin MOD Liên Quân và liên kết tải cho Android và iOS.">
-  <title>Danh sách file skin</title>
+  <title>Skin theo tướng · MOD Liên Quân</title>
   <script>
     (() => {
       let theme;
@@ -14,14 +14,15 @@
     })();
   </script>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=9">
-  <script src="app.js?v=9" defer></script>
+  <link rel="stylesheet" href="styles.css?v=10">
+  <script src="app.js?v=11" defer></script>
 </head>
 <body>
   <main>
-    <header class="page-heading"><div><p class="eyebrow">MOD LIÊN QUÂN</p><h1>Danh sách file skin</h1></div><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false" title="Bật giao diện tối"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button></header>
+    <header class="page-heading"><div><p class="eyebrow">MOD LIÊN QUÂN</p><h1 id="page-title" tabindex="-1">Danh sách tướng</h1><p class="page-description" id="page-description">Chọn một tướng để xem các skin có sẵn.</p></div><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false" title="Bật giao diện tối"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button></header>
+    <button class="back-to-heroes" id="back-to-heroes" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Tất cả tướng</button>
     <div class="search-row"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 4.5 4.5"/></svg><input id="search" type="search" placeholder="Tìm tướng hoặc tên skin…" aria-label="Tìm theo tên tướng hoặc skin" autocomplete="off" disabled></label><span class="skin-count" id="skin-count" aria-live="polite">Đang tải…</span></div>
-    <section class="skin-grid" id="skin-grid" aria-label="Danh sách skin" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></section>
+    <section class="skin-grid" id="skin-grid" aria-label="Danh sách tướng" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></section>
     <div class="empty-state" id="empty-state" hidden><p id="empty-message"></p><button id="retry" hidden>Thử lại</button></div>
   </main>
   <dialog id="detail-dialog" aria-labelledby="detail-title">

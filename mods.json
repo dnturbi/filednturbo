@@ -1,11 +1,38 @@
 [
   {
+    "hero": "KRIZZIX",
+    "skin": "NGŨ CỐC PHONG NIÊN",
+    "image": "https://image.smoba.qq.com/UGUI/SystemRes/900_HeroIcon/Sprite/BustHero/3018904.png",
+    "position": "center",
+    "category": "MIỄN PHÍ",
+    "description": "File MOD Krizzix — Ngũ Cốc Phong Niên dành cho Android.",
+    "link_android": "https://gtraffic.io/Q8JwOvB"
+  },
+  {
+    "hero": "TULEN",
+    "skin": "VŨ LĂNG TIÊN QUÂN",
+    "image": "https://image.smoba.qq.com/UGUI/SystemRes/900_HeroIcon/Sprite/BustHero/3019003.png",
+    "position": "center",
+    "category": "MIỄN PHÍ",
+    "description": "File MOD Tulen — Vũ Lăng Tiên Quân dành cho Android.",
+    "link_android": "https://gtraffic.io/ruBQDY8"
+  },
+  {
     "hero": "AMILY",
-    "skin": "GIÁNG THIÊN CHI GIÁP",
+    "skin": "MINH VƯƠNG HADES",
+    "image": "https://image.smoba.qq.com/UGUI/SystemRes/900_HeroIcon/Sprite/BustHero/3019306.png",
+    "position": "center",
+    "category": "MIỄN PHÍ",
+    "description": "File MOD Amily — Minh Vương Hades dành cho Android.",
+    "link_android": "https://gtraffic.io/soQ9on8"
+  },
+  {
+    "hero": "AMILY",
+    "skin": "GIÁNG THIÊN CHIẾN GIÁP",
     "image": "https://image.smoba.qq.com/Picture/HeroOriginalPainting/3019304.jpg",
     "position": "center",
     "category": "MIỄN PHÍ",
-    "description": "File MOD Amily — Giáng Thiên Chi Giáp dành cho Android và iOS.",
+    "description": "File MOD Amily — Giáng Thiên Chiến Giáp dành cho Android và iOS.",
     "link_android": "https://gtraffic.io/awQ625-",
     "link_ios": "https://gtraffic.io/4vQx6aC"
   },
@@ -111,11 +138,11 @@
   },
   {
     "hero": "YAN",
-    "skin": "KHÍ LINH • LONG LI KIẾM",
+    "skin": "KHÍ LINH • LY LONG KIẾM",
     "image": "https://image.smoba.qq.com/Picture/HeroOriginalPainting/3052205.jpg",
     "position": "center",
     "category": "MIỄN PHÍ",
-    "description": "File MOD Yan — Khí Linh • Long Li Kiếm dành cho Android và iOS.",
+    "description": "File MOD Yan — Khí Linh • Ly Long Kiếm dành cho Android và iOS.",
     "link_android": "https://gtraffic.io/ZTDQQ6_",
     "link_ios": "https://gtraffic.io/RcbTQS6"
   },
@@ -171,11 +198,11 @@
   },
   {
     "hero": "MURAD",
-    "skin": "THI HÀNH KIẾM",
+    "skin": "THI KIẾM HÀNH",
     "image": "https://image.smoba.qq.com/Picture/HeroOriginalPainting/3013107.jpg",
     "position": "center",
     "category": "MIỄN PHÍ",
-    "description": "File MOD Murad — Thi Hành Kiếm dành cho Android và iOS.",
+    "description": "File MOD Murad — Thi Kiếm Hành dành cho Android và iOS.",
     "link_android": "https://gtraffic.io/cI69TDQ",
     "link_ios": "https://gtraffic.io/aHQEsK6"
   },
@@ -241,11 +268,11 @@
   },
   {
     "hero": "KRIXI",
-    "skin": "HẢI LÂM",
+    "skin": "SƠN HẢI • LÂM LANG SINH",
     "image": "https://image.smoba.qq.com/Picture/HeroOriginalPainting/3010608.jpg",
     "position": "center",
     "category": "MIỄN PHÍ",
-    "description": "File MOD Krixi — Hải Lâm dành cho Android và iOS.",
+    "description": "File MOD Krixi — Sơn Hải • Lâm Lang Sinh dành cho Android và iOS.",
     "link_android": "https://gtraffic.io/cx6DSQF",
     "link_ios": "https://gtraffic.io/P6khQza"
   },
@@ -291,11 +318,11 @@
   },
   {
     "hero": "TAMYN",
-    "skin": "NGŨ HỔ TƯỚNG",
+    "skin": "THẦN UY (NGŨ HỔ TƯỚNG)",
     "image": "https://image.smoba.qq.com/Picture/HeroOriginalPainting/3051803.jpg",
     "position": "center",
     "category": "MIỄN PHÍ",
-    "description": "File MOD Tamyn — Ngũ Hổ Tướng dành cho Android và iOS.",
+    "description": "File MOD Tamyn — Thần Uy (Ngũ Hổ Tướng) dành cho Android và iOS.",
     "link_android": "https://gtraffic.io/TN6cjQD",
     "link_ios": "https://gtraffic.io/7U6taUQ"
   },
@@ -321,11 +348,11 @@
   },
   {
     "hero": "ELSU",
-    "skin": "BÁO TUYẾT",
+    "skin": "BÁO TUYẾT • SƯƠNG TRẢO",
     "image": "https://image.smoba.qq.com/Picture/HeroOriginalPainting/3019609.jpg",
     "position": "center",
     "category": "MIỄN PHÍ",
-    "description": "File MOD Elsu — Báo Tuyết dành cho Android và iOS.",
+    "description": "File MOD Elsu — Báo Tuyết • Sương Trảo dành cho Android và iOS.",
     "link_android": "https://gtraffic.io/6siSQdD",
     "link_ios": "https://gtraffic.io/oka6xrQ"
   },

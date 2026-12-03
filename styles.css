@@ -31,3 +31,17 @@ body:has(dialog[open]){overflow:hidden}#detail-dialog{width:min(520px,calc(100% 
 .detail-downloads{display:grid;gap:10px}
 .detail-download:active,.detail-close:active{transform:scale(.98)}
 
+.page-description{margin:12px 0 0;color:var(--secondary);font-size:14px;line-height:1.6}
+.back-to-heroes{display:inline-flex;align-items:center;gap:7px;padding:8px 0;margin:0 0 8px;border:0;background:none;color:var(--blue);font:inherit;font-size:14px;cursor:pointer}
+.back-to-heroes svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.back-to-heroes:hover{text-decoration:underline}
+.hero-card{display:block;width:100%;padding:0;text-align:left;color:var(--text);font:inherit;transition:transform .2s,box-shadow .2s}
+.hero-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px #0000000c}
+.hero-card:active{transform:translateY(0)}
+.hero-card-info{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:9px 8px;padding:18px}
+.hero-card-name{grid-column:1/-1;font-size:18px;line-height:1.4;font-weight:650;overflow-wrap:anywhere}
+.hero-card-count{font-size:12px;line-height:1.6;color:var(--secondary)}
+.hero-card-action{font-size:12px}
+@media(max-width:700px){.page-description{font-size:13px}.search-row{flex-wrap:wrap;gap:9px 12px}.search-box{flex-basis:100%;max-width:none}.hero-card-info{padding:14px;gap:8px}.hero-card-name{font-size:16px}.hero-card-count{font-size:11px}.hero-card-action{font-size:11px;padding:7px 10px}}
+@media(max-width:390px){.hero-card-info{padding:12px;gap:7px 4px}.hero-card-name{font-size:15px}.hero-card-action{font-size:10px;padding:7px 8px}.hero-card-count{font-size:10px}}
+
