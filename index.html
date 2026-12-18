@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#ececf1">
-  <meta name="description" content="Danh sách skin MOD Liên Quân và liên kết tải cho Android và iOS.">
-  <title>Skin theo tướng · MOD Liên Quân</title>
+  <meta name="theme-color" content="#f4f5f8">
+  <meta name="description" content="Danh sách skin MOD Liên Quân và liên kết tải cho Android.">
+  <title>Shop File DN Turbo</title>
   <script>
     (() => {
       let theme;
@@ -13,17 +13,37 @@
       document.documentElement.dataset.theme = theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
     })();
   </script>
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=10">
-  <script src="app.js?v=11" defer></script>
+  <link rel="icon" href="assets/dn-turbo-icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css?v=27">
+  <script src="i18n.js?v=22" defer></script>
+  <script src="app.js?v=26" defer></script>
 </head>
 <body>
   <main>
-    <header class="page-heading"><div><p class="eyebrow">MOD LIÊN QUÂN</p><h1 id="page-title" tabindex="-1">Danh sách tướng</h1><p class="page-description" id="page-description">Chọn một tướng để xem các skin có sẵn.</p></div><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false" title="Bật giao diện tối"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button></header>
-    <button class="back-to-heroes" id="back-to-heroes" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Tất cả tướng</button>
+    <div class="page-toolbar">
+      <header class="page-heading">
+        <div><p class="eyebrow">Share by DN Turbo</p><h1 id="page-title">Shop File DN Turbo</h1></div>
+        <div class="header-actions">
+          <div class="language-picker" id="language-picker">
+            <button class="language-toggle" id="language-toggle" type="button" aria-label="Ngôn ngữ" aria-haspopup="listbox" aria-controls="language-menu" aria-expanded="false">
+              <img class="language-flag" id="language-flag" src="assets/flags/vi.svg" width="22" height="16" alt=""><span id="language-current">VI</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="language-menu" id="language-menu" role="listbox" aria-label="Ngôn ngữ" hidden>
+              <button type="button" role="option" data-language="vi" aria-selected="true" tabindex="-1" lang="vi"><img class="language-flag" src="assets/flags/vi.svg" width="22" height="16" alt="">Tiếng Việt</button>
+              <button type="button" role="option" data-language="zh-CN" aria-selected="false" tabindex="-1" lang="zh-CN"><img class="language-flag" src="assets/flags/zh-CN.svg" width="22" height="16" alt="">中文简体</button>
+              <button type="button" role="option" data-language="zh-TW" aria-selected="false" tabindex="-1" lang="zh-TW"><img class="language-flag" src="assets/flags/zh-TW.svg" width="22" height="16" alt="">中文繁體（Đài Loan）</button>
+              <button type="button" role="option" data-language="th" aria-selected="false" tabindex="-1" lang="th"><img class="language-flag" src="assets/flags/th.svg" width="22" height="16" alt="">ไทย</button>
+              <button type="button" role="option" data-language="id" aria-selected="false" tabindex="-1" lang="id"><img class="language-flag" src="assets/flags/id.svg" width="22" height="16" alt="">Bahasa Indonesia</button>
+              <button type="button" role="option" data-language="en" aria-selected="false" tabindex="-1" lang="en"><img class="language-flag" src="assets/flags/en.svg" width="22" height="16" alt="">English</button>
+            </div>
+          </div>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false" title="Bật giao diện tối"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+        </div>
+      </header>
     <div class="search-row"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 4.5 4.5"/></svg><input id="search" type="search" placeholder="Tìm tướng hoặc tên skin…" aria-label="Tìm theo tên tướng hoặc skin" autocomplete="off" disabled></label><span class="skin-count" id="skin-count" aria-live="polite">Đang tải…</span></div>
-    <section class="skin-grid" id="skin-grid" aria-label="Danh sách tướng" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></section>
-    <div class="empty-state" id="empty-state" hidden><p id="empty-message"></p><button id="retry" hidden>Thử lại</button></div>
+    </div>
+    <div class="hero-sections" id="skin-grid" aria-label="Danh sách skin theo tướng" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div></div>
+    <div class="empty-state" id="empty-state" hidden><p id="empty-message"></p><button id="retry" data-i18n="retry" hidden>Thử lại</button></div>
   </main>
   <dialog id="detail-dialog" aria-labelledby="detail-title">
     <div class="detail-cover"><img id="detail-image" alt=""><span class="detail-shade"></span><button id="close-detail" class="detail-close" type="button" aria-label="Đóng chi tiết"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button><span class="detail-category" id="detail-category"></span></div>
@@ -31,12 +51,24 @@
       <div class="detail-title-row"><div><p class="detail-hero" id="detail-hero"></p><h2 id="detail-title"></h2></div></div>
       <p class="detail-description" id="detail-description"></p>
       <div class="detail-downloads">
-        <a class="detail-download" id="detail-download" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17v4h14v-4"/></svg><span>Tải cho Android</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-        <a class="detail-download" id="detail-download-ios" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17v4h14v-4"/></svg><span>Tải cho iOS</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <div class="detail-android-downloads" id="detail-android-downloads" hidden>
+          <a class="detail-download" id="detail-download" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17v4h14v-4"/></svg><span data-i18n="downloadAndroid">Tải cho Android</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <div class="download-divider" data-i18n="or">hoặc</div>
+          <a class="detail-download detail-download-app" id="detail-download-app" href="https://play.google.com/store/apps/details?id=com.modaov.turbogamebooster" target="_blank" rel="noopener noreferrer"><img class="store-icon" src="assets/google-play.svg" width="26" height="28" alt="Google Play"><span data-i18n="downloadApp">Tải không cần vượt link</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </div>
       </div>
-      <p class="detail-description" id="detail-unavailable" hidden>Chưa có link tải cho skin này.</p>
-      <p class="detail-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/></svg>Mở trang tải bên ngoài. Làm theo hướng dẫn trên trang để tải file.</p>
+      <p class="detail-description" id="detail-unavailable" data-i18n="noDownload" hidden>Chưa có link tải cho skin này.</p>
+      <p class="detail-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/></svg><span data-i18n="externalNote">Mở trang tải bên ngoài. Làm theo hướng dẫn trên trang để tải file.</span></p>
     </div>
   </dialog>
+  <footer class="app-install-bar">
+    <div class="app-install-inner">
+      <div class="app-install-brand">
+        <img src="assets/dn-turbo-icon.png" width="44" height="44" alt="">
+        <div class="app-install-copy"><strong>DN Turbo</strong><p>Google Play<span class="app-install-benefit"> · <span data-i18n="downloadApp">Tải không cần vượt link</span></span></p></div>
+      </div>
+      <a class="app-install-action" id="app-install-action" href="https://play.google.com/store/apps/details?id=com.modaov.turbogamebooster" target="_blank" rel="noopener noreferrer"><span data-i18n="downloadAppFab">Tải app</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17v4h14v-4"/></svg></a>
+    </div>
+  </footer>
 </body>
 </html>
