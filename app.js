@@ -51,6 +51,7 @@
     search.placeholder = t('searchPlaceholder');
     search.setAttribute('aria-label', t('searchLabel'));
     grid.setAttribute('aria-label', t('listLabel'));
+    document.querySelector('.quick-bar nav').setAttribute('aria-label', t('communityLinks'));
     document.querySelector('#close-detail').setAttribute('aria-label', t('closeDetails'));
     document.querySelector('#language-current').textContent = languageCodes[language];
     document.querySelector('#language-flag').src = `assets/flags/${language}.svg`;
@@ -152,9 +153,11 @@
       }
     });
     overlay.append(snapshot);
-    const footerSnapshot = document.querySelector('.app-install-bar').cloneNode(true);
-    footerSnapshot.querySelectorAll('[id]').forEach((element) => element.removeAttribute('id'));
-    overlay.append(footerSnapshot);
+    document.querySelectorAll('.app-install-bar,.quick-bar').forEach((bar) => {
+      const barSnapshot = bar.cloneNode(true);
+      barSnapshot.querySelectorAll('[id]').forEach((element) => element.removeAttribute('id'));
+      overlay.append(barSnapshot);
+    });
     themeChanging = true;
     root.classList.add('theme-transitioning');
     document.body.append(overlay);

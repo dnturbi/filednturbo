@@ -1,5 +1,6 @@
 window.shopTranslations = {
   vi: {
+    communityLinks: 'Kết nối với DN Turbo',
     language: 'Ngôn ngữ', searchPlaceholder: 'Tìm tướng hoặc tên skin…', searchLabel: 'Tìm theo tên tướng hoặc skin',
     listLabel: 'Danh sách skin theo tướng', loading: 'Đang tải…', retry: 'Thử lại', loadFailed: 'Chưa tải được',
     noResults: 'Không tìm thấy tướng hoặc skin phù hợp. Thử từ khóa khác nhé.', noSkins: 'Chưa có skin nào.',
@@ -15,6 +16,7 @@ window.shopTranslations = {
     metaDescription: 'Danh sách skin MOD Liên Quân và liên kết tải cho Android.'
   },
   'zh-CN': {
+    communityLinks: '关注 DN Turbo',
     language: '语言', searchPlaceholder: '搜索英雄或皮肤…', searchLabel: '按英雄或皮肤名称搜索',
     listLabel: '按英雄分类的皮肤', loading: '加载中…', retry: '重试', loadFailed: '加载失败',
     noResults: '未找到匹配的英雄或皮肤，请尝试其他关键词。', noSkins: '暂无皮肤。',
@@ -30,6 +32,7 @@ window.shopTranslations = {
     metaDescription: '传说对决 MOD 皮肤列表及 Android 下载链接。'
   },
   'zh-TW': {
+    communityLinks: '追蹤 DN Turbo',
     language: '語言', searchPlaceholder: '搜尋英雄或造型…', searchLabel: '依英雄或造型名稱搜尋',
     listLabel: '依英雄分類的造型', loading: '載入中…', retry: '重試', loadFailed: '載入失敗',
     noResults: '找不到符合的英雄或造型，請嘗試其他關鍵字。', noSkins: '目前沒有造型。',
@@ -45,6 +48,7 @@ window.shopTranslations = {
     metaDescription: '傳說對決 MOD 造型清單與 Android 下載連結。'
   },
   th: {
+    communityLinks: 'ติดตาม DN Turbo',
     language: 'ภาษา', searchPlaceholder: 'ค้นหาฮีโร่หรือสกิน…', searchLabel: 'ค้นหาด้วยชื่อฮีโร่หรือสกิน',
     listLabel: 'สกินแยกตามฮีโร่', loading: 'กำลังโหลด…', retry: 'ลองอีกครั้ง', loadFailed: 'โหลดไม่สำเร็จ',
     noResults: 'ไม่พบฮีโร่หรือสกินที่ตรงกัน โปรดลองคำค้นอื่น', noSkins: 'ยังไม่มีสกิน',
@@ -60,6 +64,7 @@ window.shopTranslations = {
     metaDescription: 'รายการสกิน MOD RoV และลิงก์ดาวน์โหลดสำหรับ Android'
   },
   id: {
+    communityLinks: 'Ikuti DN Turbo',
     language: 'Bahasa', searchPlaceholder: 'Cari hero atau nama skin…', searchLabel: 'Cari berdasarkan nama hero atau skin',
     listLabel: 'Daftar skin per hero', loading: 'Memuat…', retry: 'Coba lagi', loadFailed: 'Gagal memuat',
     noResults: 'Hero atau skin tidak ditemukan. Coba kata kunci lain.', noSkins: 'Belum ada skin.',
@@ -75,6 +80,7 @@ window.shopTranslations = {
     metaDescription: 'Daftar skin MOD Arena of Valor dan tautan unduhan untuk Android.'
   },
   en: {
+    communityLinks: 'Connect with DN Turbo',
     language: 'Language', searchPlaceholder: 'Search heroes or skins…', searchLabel: 'Search by hero or skin name',
     listLabel: 'Skins by hero', loading: 'Loading…', retry: 'Retry', loadFailed: 'Unable to load',
     noResults: 'No matching heroes or skins. Try another search.', noSkins: 'No skins yet.',

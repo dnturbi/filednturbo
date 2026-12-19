@@ -14,11 +14,20 @@
     })();
   </script>
   <link rel="icon" href="assets/dn-turbo-icon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=28">
-  <script src="i18n.js?v=22" defer></script>
-  <script src="app.js?v=26" defer></script>
+  <link rel="stylesheet" href="styles.css?v=30">
+  <script src="i18n.js?v=24" defer></script>
+  <script src="app.js?v=28" defer></script>
 </head>
 <body>
+  <aside class="app-install-bar">
+    <div class="app-install-inner">
+      <div class="app-install-brand">
+        <img src="assets/dn-turbo-icon.png" width="44" height="44" alt="">
+        <div class="app-install-copy"><strong>DN Turbo</strong><p>Google Play<span class="app-install-benefit"> · <span data-i18n="downloadApp">Tải không cần vượt link</span></span></p></div>
+      </div>
+      <a class="app-install-action" id="app-install-action" href="https://play.google.com/store/apps/details?id=com.modaov.turbogamebooster" target="_blank" rel="noopener noreferrer"><span data-i18n="downloadAppFab">Tải app</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17v4h14v-4"/></svg></a>
+    </div>
+  </aside>
   <main>
     <div class="page-toolbar">
       <header class="page-heading">
@@ -61,14 +70,12 @@
       <p class="detail-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.1"/></svg><span data-i18n="externalNote">Mở trang tải bên ngoài. Làm theo hướng dẫn trên trang để tải file.</span></p>
     </div>
   </dialog>
-  <footer class="app-install-bar">
-    <div class="app-install-inner">
-      <div class="app-install-brand">
-        <img src="assets/dn-turbo-icon.png" width="44" height="44" alt="">
-        <div class="app-install-copy"><strong>DN Turbo</strong><p>Google Play<span class="app-install-benefit"> · <span data-i18n="downloadApp">Tải không cần vượt link</span></span></p></div>
-      </div>
-      <a class="app-install-action" id="app-install-action" href="https://play.google.com/store/apps/details?id=com.modaov.turbogamebooster" target="_blank" rel="noopener noreferrer"><span data-i18n="downloadAppFab">Tải app</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17v4h14v-4"/></svg></a>
-    </div>
+  <footer class="quick-bar">
+    <nav class="quick-bar-inner" aria-label="Kết nối với DN Turbo">
+      <a class="quick-action" href="https://facebook.com/profile.php?id=61560066434368" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1877f2"/><path fill="#fff" d="M13.5 23v-9h3l.5-3.5h-3.5V8.3c0-1 .3-1.8 1.8-1.8h1.9V3.3c-.4-.1-1.5-.2-2.8-.2-2.8 0-4.7 1.7-4.7 4.8v2.6H6.5V14h3.2v9Z"/></svg><span>Facebook</span></a>
+      <a class="quick-action" href="https://t.me/+lrJg6cp8TpkwM2Jl" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#229ed9"/><path fill="#fff" d="m18.4 6.9-2.1 10c-.2.7-.6.9-1.2.5l-3.2-2.3-1.5 1.4c-.2.2-.3.3-.6.3l.2-3.3 6-5.4c.3-.2-.1-.4-.4-.2l-7.4 4.7L5 11.5c-.7-.2-.7-.7.2-1L17.6 5.7c.6-.2 1.1.2.8 1.2Z"/></svg><span>Telegram</span></a>
+      <a class="quick-action" href="https://www.youtube.com/@DNTurbo" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="#ff0033"/><path d="m10 8 6 4-6 4Z" fill="#fff"/></svg><span>YouTube</span></a>
+    </nav>
   </footer>
 </body>
 </html>
