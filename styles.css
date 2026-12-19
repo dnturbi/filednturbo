@@ -25,7 +25,7 @@ button:disabled { cursor:default }
 ::selection { background:#c9e2ff }
 main { width:100%; max-width:1480px; margin:auto; padding:22px 32px calc(96px + env(safe-area-inset-bottom)) }
 .page-toolbar { position:sticky; top:calc(var(--app-bar-height) + env(safe-area-inset-top)); z-index:20; padding:12px 0 0; margin-bottom:18px; border-bottom:1px solid var(--border); background:var(--background); background:color-mix(in srgb,var(--background) 96%,transparent); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px) }
-.page-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:14px }
+.page-heading { position:relative; z-index:21; display:flex; align-items:center; justify-content:space-between; gap:16px; padding-top:12px; margin-bottom:14px }
 .page-heading>div { min-width:0 }
 .header-actions { display:flex; align-items:center; gap:8px; flex-shrink:0 }
 .language-picker { position:relative; flex-shrink:0 }
@@ -55,7 +55,7 @@ h1 { margin:0; font-size:32px; font-weight:700; line-height:1.25; letter-spacing
 
 /* Each hero keeps a small heading, followed by its visible skin cards. */
 .hero-sections { display:grid; grid-template-columns:minmax(0,1fr); gap:28px; min-width:0 }
-.hero-sections,.hero-section { scroll-margin-top:calc(var(--app-bar-height) + env(safe-area-inset-top) + 160px) }
+.hero-sections,.hero-section { scroll-margin-top:calc(var(--app-bar-height) + env(safe-area-inset-top) + 90px) }
 .hero-section { min-width:0; max-width:100% }
 .hero-section+.hero-section { padding-top:22px; border-top:1px solid var(--border) }
 .hero-section-heading { display:flex; align-items:center; gap:13px; min-width:0; margin-bottom:16px }
