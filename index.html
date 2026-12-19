@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="vi">
+<html lang="vi" data-holiday="on">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f4f5f8">
+  <meta name="theme-color" content="#deedf2">
   <meta name="description" content="Danh sách skin MOD Liên Quân và liên kết tải cho Android.">
   <title>Shop File DN Turbo</title>
   <script>
@@ -14,12 +14,21 @@
     })();
   </script>
   <link rel="icon" href="assets/dn-turbo-icon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=31">
-  <script src="i18n.js?v=24" defer></script>
-  <script src="app.js?v=28" defer></script>
+  <link rel="stylesheet" href="styles.css?v=41">
+  <script src="i18n.js?v=28" defer></script>
+  <script src="app.js?v=34" defer></script>
 </head>
 <body>
+  <div class="winter-backdrop" aria-hidden="true">
+    <div class="winter-aurora"></div>
+    <div class="winter-stars"></div>
+    <span class="winter-shooting-star"></span><span class="winter-shooting-star winter-shooting-star-second"></span>
+    <img class="winter-village" src="assets/christmas-village.svg" width="640" height="240" alt="" fetchpriority="high">
+    <div class="winter-vignette"></div>
+  </div>
+  <div class="holiday-snow" id="holiday-snow" aria-hidden="true"></div>
   <aside class="app-install-bar">
+    <div class="holiday-lights" id="holiday-lights" aria-hidden="true"></div>
     <div class="app-install-inner">
       <div class="app-install-brand">
         <img src="assets/dn-turbo-icon.png" width="44" height="44" alt="">
@@ -48,15 +57,19 @@
           <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false" title="Bật giao diện tối"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
         </div>
       </header>
+    <div class="holiday-banner">
+      <div class="holiday-greeting"><span class="holiday-tree" aria-hidden="true">🎄</span><div><span class="holiday-kicker">DN TURBO · CHRISTMAS</span><p data-i18n="holidayGreeting">Giáng sinh an lành!</p><span class="holiday-subtitle" data-i18n="holidaySubtitle">Một mùa lễ hội thật nhiều niềm vui.</span></div></div>
+    </div>
     <div class="page-toolbar">
-      <div class="search-row"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 4.5 4.5"/></svg><input id="search" type="search" placeholder="Tìm tướng hoặc tên skin…" aria-label="Tìm theo tên tướng hoặc skin" autocomplete="off" disabled></label><span class="skin-count" id="skin-count" aria-live="polite">Đang tải…</span></div>
+      <div class="search-row"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 4.5 4.5"/></svg><input id="search" type="search" placeholder="Tìm tướng hoặc tên skin…" aria-label="Tìm theo tên tướng hoặc skin" autocomplete="off" disabled><span class="search-frost" aria-hidden="true">❄</span></label><span class="skin-count" id="skin-count" aria-live="polite">Đang tải…</span></div>
     </div>
     <div class="hero-sections" id="skin-grid" aria-label="Danh sách skin theo tướng" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div></div>
-    <div class="empty-state" id="empty-state" hidden><p id="empty-message"></p><button id="retry" data-i18n="retry" hidden>Thử lại</button></div>
+    <div class="empty-state" id="empty-state" hidden><span class="empty-gift" aria-hidden="true">🎁</span><p id="empty-message"></p><button id="retry" data-i18n="retry" hidden>Thử lại</button></div>
   </main>
   <dialog id="detail-dialog" aria-labelledby="detail-title">
     <div class="detail-cover"><img id="detail-image" alt=""><span class="detail-shade"></span><button id="close-detail" class="detail-close" type="button" aria-label="Đóng chi tiết"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button><span class="detail-category" id="detail-category"></span></div>
     <div class="detail-body">
+      <p class="detail-festive-greeting"><span aria-hidden="true">✦</span><span data-i18n="holidayGreeting">Giáng sinh an lành!</span><span aria-hidden="true">✦</span></p>
       <div class="detail-title-row"><div><p class="detail-hero" id="detail-hero"></p><h2 id="detail-title"></h2></div></div>
       <p class="detail-description" id="detail-description"></p>
       <div class="detail-downloads">
@@ -71,6 +84,9 @@
     </div>
   </dialog>
   <footer class="quick-bar">
+    <div class="footer-winter-scene" aria-hidden="true">
+      <div class="santa-flight"><img src="assets/santa-sleigh.svg" width="320" height="100" alt=""></div>
+    </div>
     <nav class="quick-bar-inner" aria-label="Kết nối với DN Turbo">
       <a class="quick-action" href="https://facebook.com/profile.php?id=61560066434368" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1877f2"/><path fill="#fff" d="M13.5 23v-9h3l.5-3.5h-3.5V8.3c0-1 .3-1.8 1.8-1.8h1.9V3.3c-.4-.1-1.5-.2-2.8-.2-2.8 0-4.7 1.7-4.7 4.8v2.6H6.5V14h3.2v9Z"/></svg><span>Facebook</span></a>
       <a class="quick-action" href="https://t.me/+lrJg6cp8TpkwM2Jl" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#229ed9"/><path fill="#fff" d="m18.4 6.9-2.1 10c-.2.7-.6.9-1.2.5l-3.2-2.3-1.5 1.4c-.2.2-.3.3-.6.3l.2-3.3 6-5.4c.3-.2-.1-.4-.4-.2l-7.4 4.7L5 11.5c-.7-.2-.7-.7.2-1L17.6 5.7c.6-.2 1.1.2.8 1.2Z"/></svg><span>Telegram</span></a>

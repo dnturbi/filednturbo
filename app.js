@@ -99,7 +99,76 @@
   function syncTheme() {
     const dark = document.documentElement.dataset.theme === 'dark';
     syncThemeButton(themeToggle, dark);
-    document.querySelector('meta[name="theme-color"]').content = dark ? '#161618' : '#f4f5f8';
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#0b2630' : '#deedf2';
+  }
+
+  function holidayBurst(control, event) {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || document.hidden || control.disabled) return;
+    if (detailDialog.open && !detailDialog.contains(control)) return;
+    const host = detailDialog.open ? detailDialog : document.body;
+    const active = host.querySelectorAll('.holiday-burst');
+    if (active.length >= 3) active[0].remove();
+    const rect = control.getBoundingClientRect();
+    let x = event?.detail > 0 ? event.clientX : rect.left + rect.width / 2;
+    let y = event?.detail > 0 ? event.clientY : rect.top + rect.height / 2;
+    const burst = document.createElement('div');
+    burst.className = 'holiday-burst';
+    if (detailDialog.open) {
+      const hostRect = host.getBoundingClientRect();
+      x += host.scrollLeft - hostRect.left - host.clientLeft;
+      y += host.scrollTop - hostRect.top - host.clientTop;
+      burst.classList.add('holiday-burst-dialog');
+      burst.style.height = `${host.scrollHeight}px`;
+    }
+    burst.setAttribute('aria-hidden', 'true');
+    for (let index = 0; index < 8; index++) {
+      const spark = document.createElement('span');
+      const angle = index * Math.PI / 4;
+      const distance = 24 + Math.random() * 24;
+      spark.textContent = index % 3 === 0 ? '❄' : '✦';
+      spark.style.cssText = `left:${x - 7}px;top:${y - 7}px;--spark-x:${Math.cos(angle) * distance}px;--spark-y:${Math.sin(angle) * distance - 12}px;--spark-color:${['#e8c77e', '#bdeee0', '#ed8b9b'][index % 3]}`;
+      burst.append(spark);
+    }
+    host.append(burst);
+    setTimeout(() => burst.remove(), 750);
+  }
+
+  function initHoliday() {
+    const snow = document.querySelector('#holiday-snow');
+    const flakes = document.createDocumentFragment();
+    for (let index = 0; index < 96; index++) {
+      const flake = document.createElement('span');
+      const depth = index % 3;
+      flake.className = `holiday-flake holiday-flake-${['far', 'middle', 'near'][depth]}`;
+      if (index % 10 === 0) {
+        flake.classList.add('holiday-flake-star');
+        flake.textContent = '❄';
+      }
+      const duration = [18, 12, 8][depth] + Math.random() * [12, 8, 6][depth];
+      const size = [3, 5, 9][depth] + Math.random() * [2, 4, 6][depth];
+      flake.style.cssText = `left:${Math.random() * 100}%;--fall-time:${duration}s;--fall-delay:${-Math.random() * duration}s;--drift:${Math.random() * 140 - 70}px;--flake-size:${size}px;--flake-opacity:${[.4, .6, .7][depth] + Math.random() * .15}`;
+      flakes.append(flake);
+    }
+    snow.append(flakes);
+    const lights = document.querySelector('#holiday-lights');
+    const bulbs = document.createDocumentFragment();
+    for (let index = 0; index < 28; index++) {
+      const bulb = document.createElement('span');
+      bulb.className = 'holiday-bulb';
+      bulb.style.animationDelay = `${-index * .37}s`;
+      bulbs.append(bulb);
+    }
+    lights.append(bulbs);
+    const syncVisibility = () => {
+      document.documentElement.classList.toggle('holiday-paused', document.hidden);
+    };
+    document.addEventListener('visibilitychange', syncVisibility);
+    document.addEventListener('click', (event) => {
+      const control = event.target.closest('button,a');
+      if (control && !event.defaultPrevented) holidayBurst(control, event);
+    });
+    search.addEventListener('focus', () => holidayBurst(document.querySelector('.search-frost')));
+    syncVisibility();
   }
 
   async function toggleTheme() {
@@ -152,7 +221,7 @@
         card.style.height = `${rect.height}px`;
       }
     });
-    overlay.append(snapshot);
+    overlay.append(document.querySelector('.winter-backdrop').cloneNode(true), snapshot);
     document.querySelectorAll('.app-install-bar,.quick-bar').forEach((bar) => {
       const barSnapshot = bar.cloneNode(true);
       barSnapshot.querySelectorAll('[id]').forEach((element) => element.removeAttribute('id'));
@@ -183,6 +252,7 @@
     renderDetail(mod);
     detailDialog.showModal();
     detailDialog.scrollTop = 0;
+    holidayBurst(detailDialog.querySelector('.detail-festive-greeting'));
   }
 
   function renderDetail(mod) {
@@ -326,7 +396,7 @@
     details.setAttribute('aria-label', t('viewDetails', { hero: titleCase(mod.hero), skin: titleCase(mod.skin) }));
     details.setAttribute('aria-haspopup', 'dialog');
     details.setAttribute('aria-controls', 'detail-dialog');
-    details.innerHTML = '<span data-i18n="details"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>';
+    details.innerHTML = '<svg class="gift-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v11H4zM3 6h18v4H3zM12 6v15M12 6H8.5A2.5 2.5 0 1 1 11 3.5L12 6Zm0 0h3.5A2.5 2.5 0 1 0 13 3.5L12 6Z"/></svg><span data-i18n="details"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>';
     details.querySelector('span').textContent = t('details');
     bottom.append(details);
     info.append(hero, name, bottom);
@@ -412,6 +482,7 @@
     const rect = detailDialog.getBoundingClientRect();
     if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) detailDialog.close();
   });
+  initHoliday();
   syncLanguage();
   loadMods();
 })();

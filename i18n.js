@@ -1,5 +1,6 @@
 window.shopTranslations = {
   vi: {
+    holidayGreeting: 'Giáng sinh an lành!', holidaySubtitle: 'Một mùa lễ hội thật nhiều niềm vui.',
     communityLinks: 'Kết nối với DN Turbo',
     language: 'Ngôn ngữ', searchPlaceholder: 'Tìm tướng hoặc tên skin…', searchLabel: 'Tìm theo tên tướng hoặc skin',
     listLabel: 'Danh sách skin theo tướng', loading: 'Đang tải…', retry: 'Thử lại', loadFailed: 'Chưa tải được',
@@ -16,6 +17,7 @@ window.shopTranslations = {
     metaDescription: 'Danh sách skin MOD Liên Quân và liên kết tải cho Android.'
   },
   'zh-CN': {
+    holidayGreeting: '圣诞快乐！', holidaySubtitle: '愿这个节日充满欢乐。',
     communityLinks: '关注 DN Turbo',
     language: '语言', searchPlaceholder: '搜索英雄或皮肤…', searchLabel: '按英雄或皮肤名称搜索',
     listLabel: '按英雄分类的皮肤', loading: '加载中…', retry: '重试', loadFailed: '加载失败',
@@ -32,6 +34,7 @@ window.shopTranslations = {
     metaDescription: '传说对决 MOD 皮肤列表及 Android 下载链接。'
   },
   'zh-TW': {
+    holidayGreeting: '聖誕快樂！', holidaySubtitle: '願這個節日充滿歡樂。',
     communityLinks: '追蹤 DN Turbo',
     language: '語言', searchPlaceholder: '搜尋英雄或造型…', searchLabel: '依英雄或造型名稱搜尋',
     listLabel: '依英雄分類的造型', loading: '載入中…', retry: '重試', loadFailed: '載入失敗',
@@ -48,6 +51,7 @@ window.shopTranslations = {
     metaDescription: '傳說對決 MOD 造型清單與 Android 下載連結。'
   },
   th: {
+    holidayGreeting: 'สุขสันต์วันคริสต์มาส!', holidaySubtitle: 'ขอให้เทศกาลนี้เต็มไปด้วยความสุข',
     communityLinks: 'ติดตาม DN Turbo',
     language: 'ภาษา', searchPlaceholder: 'ค้นหาฮีโร่หรือสกิน…', searchLabel: 'ค้นหาด้วยชื่อฮีโร่หรือสกิน',
     listLabel: 'สกินแยกตามฮีโร่', loading: 'กำลังโหลด…', retry: 'ลองอีกครั้ง', loadFailed: 'โหลดไม่สำเร็จ',
@@ -64,6 +68,7 @@ window.shopTranslations = {
     metaDescription: 'รายการสกิน MOD RoV และลิงก์ดาวน์โหลดสำหรับ Android'
   },
   id: {
+    holidayGreeting: 'Selamat Natal!', holidaySubtitle: 'Semoga musim liburan penuh sukacita.',
     communityLinks: 'Ikuti DN Turbo',
     language: 'Bahasa', searchPlaceholder: 'Cari hero atau nama skin…', searchLabel: 'Cari berdasarkan nama hero atau skin',
     listLabel: 'Daftar skin per hero', loading: 'Memuat…', retry: 'Coba lagi', loadFailed: 'Gagal memuat',
@@ -80,6 +85,7 @@ window.shopTranslations = {
     metaDescription: 'Daftar skin MOD Arena of Valor dan tautan unduhan untuk Android.'
   },
   en: {
+    holidayGreeting: 'Merry Christmas!', holidaySubtitle: 'Wishing you a season full of joy.',
     communityLinks: 'Connect with DN Turbo',
     language: 'Language', searchPlaceholder: 'Search heroes or skins…', searchLabel: 'Search by hero or skin name',
     listLabel: 'Skins by hero', loading: 'Loading…', retry: 'Retry', loadFailed: 'Unable to load',
